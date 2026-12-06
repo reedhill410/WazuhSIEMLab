@@ -19,7 +19,7 @@ Deploy and configure a Wazuh SIEM platform within an Ubuntu virtual machine usin
 
 ### Tools Used
 
--VMware Workstation for Virtual machine creation and management.
+- VMware Workstation for Virtual machine creation and management.
 - Ubuntu Linux as the Operating system hosting the SIEM.
 - Wazuh SIEM (Security monitoring, log analysis, and threat detection platform).
 - Linux Terminal (Command-line configuration).
